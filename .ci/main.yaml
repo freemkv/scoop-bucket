@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://modernci.dev/schema/ci.json
+# Imported from .github/workflows/ci.yml, .github/workflows/excavator.yml, .github/workflows/generator.yml by import-github-actions 0.0.0.
+checks:
+  # from .github/workflows/generator.yml:15 (job check)
+  check:
+    run: |-
+      set -e
+      # Manifests match the latest releases
+      python3 bin/generate.py --check
