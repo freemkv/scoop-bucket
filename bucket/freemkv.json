@@ -1,17 +1,17 @@
 {
-    "version": "1.8.11",
+    "version": "1.8.12",
     "description": "Rip DVD, Blu-ray and UHD discs to MKV without re-encoding (desktop app + command line)",
     "homepage": "https://freemkv.org",
     "license": "MIT",
     "notes": "Run `freemkv` for the command line; the desktop app is in the Start menu (Scoop Apps).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-x86_64-windows.zip",
-            "hash": "27373799dd4819e60a9c4ae8e0dc65f8816e2d5fd8b0a6e6daf7db6f2e842d49"
+            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-x86_64-windows.zip",
+            "hash": "fc2b111e88cc66adb0a987b20baa66e1edb012f3c0bab6a6fa8431c79f4809a6"
         },
         "arm64": {
-            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.11/freemkv-aarch64-windows.zip",
-            "hash": "f1f2375a407fe31d497a43d7f64e3f3119606e4a0920c4559b28e115332e014e"
+            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.12/freemkv-aarch64-windows.zip",
+            "hash": "eb0440d706afd79fb6f42bc2603914161be0c2614b883cbe42a046818e42da38"
         }
     },
     "bin": "freemkv.com",
