@@ -1,17 +1,17 @@
 {
-    "version": "1.8.14",
+    "version": "1.8.15",
     "description": "Rip DVD, Blu-ray and UHD discs to MKV without re-encoding (command line only)",
     "homepage": "https://freemkv.org",
     "license": "MIT",
     "notes": "Provides the same `freemkv` command as the freemkv app package; install one or the other.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.14/freemkv-cli-x86_64-windows.exe#/freemkv.exe",
-            "hash": "3e19d2f492767a98b1a820fd2bc299ad38c7c20161f3617aa36f1d301bfe931a"
+            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.15/freemkv-cli-x86_64-windows.exe#/freemkv.exe",
+            "hash": "f584e5857bb26dda40cab36c343d7cc2296f64d417255d8feac416723b537aff"
         },
         "arm64": {
-            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.14/freemkv-cli-aarch64-windows.exe#/freemkv.exe",
-            "hash": "52d68c79b1aa7fca008c5d709cfd286bd27e522931ff753b5d62a938617aa006"
+            "url": "https://github.com/freemkv/freemkv/releases/download/v1.8.15/freemkv-cli-aarch64-windows.exe#/freemkv.exe",
+            "hash": "607e7984a98f540a3afbb6e5778d8ff0ec61b88bff1151a091d492082bbc8563"
         }
     },
     "bin": "freemkv.exe",
